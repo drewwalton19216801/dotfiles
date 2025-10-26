@@ -1,0 +1,8 @@
+# Alacritty configuration
+window:
+opacity: 0.8 # 1.0 = solid, 0.8 = see-through
+
+Colors:
+primary:
+Background: '0x000000' # black background
+foreground: '0xffffff' # white text
